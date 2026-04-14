@@ -11,13 +11,9 @@ import 'dart:io';
 
 void main() {
   print("======== SEJA BEM-VINDO AO MASTERMIND ========");
-  print("""REGRAS:
-    - Você deve advinhar uma sequencia de 4 dígitos;
-    - Você possui 10 tentativas;
-    - Se errar todas, perde;
-    
-    Boa sorte!
-  """);
+  print("REGRAS: \n- Você deve advinhar uma sequencia de 4 dígitos; \n- Você possui 10 tentativas;");
+  print("- A cada tentativa sua serão mostrados: \n\t *Pinos Pretos: quantos números dos estão certos e nas posições certas");
+  print("\t *Pinos brancos: quantos números que estão certos mas nas posições erradas \n- Boa Sorte!");
   
     Random random = Random();
     int vidas = 10;
